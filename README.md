@@ -1,5 +1,5 @@
 # DevAgent
-[![DevAgent CI](https://github.com/VishKapare10/DevAgent/actions/workflows/dotnet-ci.yml/badge.svg)](https://github.com/VishKapare10/DevAgent/actions/workflows/dotnet-ci.yml)
+[![DevAgent CI](https://img.shields.io/github/actions/workflow/status/VishKapare10/DevAgent/dotnet-ci.yml?branch=main&label=DevAgent%20CI)](https://github.com/VishKapare10/DevAgent/actions/workflows/dotnet-ci.yml)
 # DevAgent – AI-Powered .NET Developer Assistant
 
 <p align="center">
